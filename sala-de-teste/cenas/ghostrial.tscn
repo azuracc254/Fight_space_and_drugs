@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://d3e1kmjk4n5e2"]
+
+[ext_resource type="Script" uid="uid://dirty5cy2xx4m" path="res://cenas/assets/script_dash_ghost/ghostrial.gd" id="1_2bb5f"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_a8ku5"]
+
+[node name="ghost" type="Node2D" unique_id=207696952]
+script = ExtResource("1_2bb5f")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=323669808]
+sprite_frames = SubResource("SpriteFrames_a8ku5")
