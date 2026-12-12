@@ -1,0 +1,11 @@
+[gd_resource type="Theme" format=3 uid="uid://d0jif8sx628ca"]
+
+[ext_resource type="StyleBox" uid="uid://bkhxcoswttsnc" path="res://cenas/assets/recursos/new_style_box_flat.tres" id="1_7p3vw"]
+[ext_resource type="FontFile" uid="uid://dufb0nu64ib2y" path="res://cenas/assets/font/upheavtt.ttf" id="2_k866c"]
+
+[resource]
+default_font = ExtResource("2_k866c")
+default_font_size = 32
+PanelContainer/styles/panel = ExtResource("1_7p3vw")
+RichTextLabelTitle/base_type = &"RichTextLabel"
+RichTextLabelTitle/font_sizes/normal_font_size = 64

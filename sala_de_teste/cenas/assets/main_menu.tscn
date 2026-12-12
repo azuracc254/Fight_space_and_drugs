@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://bhuwfchs7plu5"]
+
+[ext_resource type="Theme" uid="uid://d0jif8sx628ca" path="res://cenas/assets/recursos/HubTheme.tres" id="1_ka5l7"]
+[ext_resource type="PackedScene" uid="uid://b67j508t5lmeb" path="res://cenas/botões/play_buton.tscn" id="2_m3w8c"]
+
+[node name="MainMenu" type="Control" unique_id=1157792070]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_ka5l7")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=178335750]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer" unique_id=1156358836]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+
+[node name="Titulo" type="RichTextLabel" parent="PanelContainer/VBoxContainer" unique_id=672859061]
+layout_mode = 2
+size_flags_vertical = 0
+theme_type_variation = &"RichTextLabelTitle"
+text = "Fight Space and Drugs"
+fit_content = true
+autowrap_mode = 0
+
+[node name="PlayButon" parent="PanelContainer/VBoxContainer" unique_id=1721236068 instance=ExtResource("2_m3w8c")]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+text = "Jogar"
+
+[node name="Quit" parent="PanelContainer/VBoxContainer" unique_id=1551838714 instance=ExtResource("2_m3w8c")]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Sair"
+
+[node name="Options" parent="PanelContainer/VBoxContainer" unique_id=1493653676 instance=ExtResource("2_m3w8c")]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 4
+text = "Opções"

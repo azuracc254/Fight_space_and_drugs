@@ -104,8 +104,6 @@ hframes = 16
 
 [node name="Timer" type="Timer" parent="." unique_id=628167194]
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=1365511818]
-
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1751218711]
 position = Vector2(2, -13)
 scale = Vector2(0.8645833, 0.9166667)

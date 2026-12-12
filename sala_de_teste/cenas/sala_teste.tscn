@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://djt6qfna5po2c" path="res://cenas/assets/player_sprites/ATTACK 1.png" id="4_q0lo2"]
 [ext_resource type="Texture2D" uid="uid://bdetuy3uc38gr" path="res://cenas/assets/player_sprites/Untitled 09-12-2026 07-03-18.png" id="5_1t5yi"]
 [ext_resource type="Texture2D" uid="uid://bfay27bkwttdc" path="res://cenas/assets/player_sprites/HURT.png" id="5_s130w"]
+[ext_resource type="Texture2D" uid="uid://dgt5kpogupc14" path="res://cenas/assets/player_sprites/unnamed.png" id="8_1t5yi"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_a8ku5"]
 size = Vector2(507, 20)
@@ -182,6 +183,22 @@ region = Rect2(1344, 0, 96, 96)
 atlas = ExtResource("3_s4t24")
 region = Rect2(1440, 0, 96, 96)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_8p58e"]
+atlas = ExtResource("8_1t5yi")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rxbgu"]
+atlas = ExtResource("8_1t5yi")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1a7vb"]
+atlas = ExtResource("8_1t5yi")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_niqhh"]
+atlas = ExtResource("8_1t5yi")
+region = Rect2(96, 0, 32, 32)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_jtwau"]
 animations = [{
 "frames": [{
@@ -335,11 +352,31 @@ animations = [{
 "name": &"RUN",
 "speed": 5.0
 }, {
+"frames": [{
+"duration": 0.8,
+"texture": SubResource("AtlasTexture_8p58e")
+}, {
+"duration": 0.8,
+"texture": SubResource("AtlasTexture_rxbgu")
+}, {
+"duration": 0.8,
+"texture": SubResource("AtlasTexture_1a7vb")
+}, {
+"duration": 0.8,
+"texture": SubResource("AtlasTexture_niqhh")
+}],
+"loop": 1,
+"name": &"WALK",
+"speed": 5.0
+}, {
 "frames": [],
 "loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jtwau"]
+size = Vector2(20, 64)
 
 [node name="sala_teste" type="Node2D" unique_id=345275160]
 
@@ -367,13 +404,39 @@ shape = SubResource("RectangleShape2D_eu64u")
 
 [node name="Timer" type="Timer" parent="CharacterBody2D" unique_id=799579912]
 
-[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=701631198]
-
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=1240771600]
 texture_filter = 1
-position = Vector2(1.0000024, 2.999998)
-scale = Vector2(0.50037986, 0.662218)
+position = Vector2(0.9999976, 3.0000048)
+scale = Vector2(0.51060665, 0.66444236)
 sprite_frames = SubResource("SpriteFrames_jtwau")
-animation = &"DASH"
+animation = &"WALK"
 
 [node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=438221971]
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=706977609]
+zoom = Vector2(1.5, 1.5)
+position_smoothing_enabled = true
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=1032930466]
+position = Vector2(217, 366)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=1934767912]
+position = Vector2(0, -8)
+shape = SubResource("RectangleShape2D_jtwau")
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D2" unique_id=942802017]
+position = Vector2(-0.5000019, -10.000002)
+scale = Vector2(0.16406249, 0.54687506)
+texture = ExtResource("2_s4t24")
+
+[node name="StaticBody2D3" type="StaticBody2D" parent="." unique_id=178502727]
+position = Vector2(320, 343)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D3" unique_id=1511675039]
+position = Vector2(0, -8)
+shape = SubResource("RectangleShape2D_jtwau")
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D3" unique_id=2129003077]
+position = Vector2(-0.5000019, -10.000002)
+scale = Vector2(0.16406249, 0.54687506)
+texture = ExtResource("2_s4t24")
